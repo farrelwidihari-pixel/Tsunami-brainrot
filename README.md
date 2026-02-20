@@ -1,0 +1,2 @@
+# Tsunami-brainrot
+Onlyfwarel
